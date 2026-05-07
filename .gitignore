@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# AI assistants
+.claude/
+CLAUDE.md
+claude.md
+.cursor/
+.aider*
+.continue/
+
+# Model checkpoints / training artifacts
+*.pth
+*.pt
+*.ckpt
+temp/
+PatchTST/PatchTST_self_supervised/saved_models/
+PatchTST/PatchTST_self_supervised/temp/
+SimMTM/SimMTM_Forecasting/checkpoints/
+SimMTM/SimMTM_Forecasting/outputs/
+SimMTM/SimMTM_Forecasting/test_results/
+st-mtm/outputs/
+st-mtm/checkpoints/
+st-mtm/pretrain_checkpoints/
+
+# Training logs
+results/logs/
+*.log
+
+# Raw data (fetch from source; symlinks differ per machine)
+dataset/ETT-small
+SimMTM/SimMTM_Forecasting/dataset/ETT-small/*.csv
+st-mtm/datasets/*.csv
+
+# Local notes / scratch
+*.bak
+*.tmp
+scratch/
+notes/

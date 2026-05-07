@@ -1,0 +1,28 @@
+{
+  "dataset": "ETTm2",
+  "channels": [
+    "HUFL",
+    "HULL",
+    "MUFL",
+    "MULL",
+    "LUFL",
+    "LULL",
+    "OT"
+  ],
+  "scales": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "window": 50,
+  "m": 2,
+  "r_factor": 0.2,
+  "shape": [
+    7,
+    5,
+    69680
+  ],
+  "build_seconds": 51.63
+}
